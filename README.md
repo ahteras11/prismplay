@@ -1,1 +1,1 @@
-# prismplay
+PrismPlay is a multi-camera video streaming platform designed to provide users with a more interactive video-watching and streaming experience. It allows users to watch the same event from 2–4 different synchronized camera angles. Users can switch between camera views without restarting the video or losing their playback position.
